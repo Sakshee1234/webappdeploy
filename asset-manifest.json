@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/webappdeploy/static/css/main.e33d87a3.css",
+    "main.js": "/webappdeploy/static/js/main.055b2533.js",
+    "static/js/483.b01fc26e.chunk.js": "/webappdeploy/static/js/483.b01fc26e.chunk.js",
+    "static/media/tom_talking.gif": "/webappdeploy/static/media/tom_talking.a546f87a3e48a87010dd.gif",
+    "static/media/workheader.png": "/webappdeploy/static/media/workheader.e3759c7fe4410da89c3c.png",
+    "static/media/help1.jpg": "/webappdeploy/static/media/help1.5c7741a64fec98ddbd94.jpg",
+    "static/media/world-autism-awareness-day-concept-free-vector.jpg": "/webappdeploy/static/media/world-autism-awareness-day-concept-free-vector.3e11f7c21d6c487854e4.jpg",
+    "static/media/Bulbasaur.png": "/webappdeploy/static/media/Bulbasaur.4a357e8ec004da146532.png",
+    "static/media/ButterFree.png": "/webappdeploy/static/media/ButterFree.427f47074eb696a625ab.png",
+    "static/media/map.jpg": "/webappdeploy/static/media/map.b3a8a395b29f77e0e710.jpg",
+    "static/media/helpnews1.png": "/webappdeploy/static/media/helpnews1.fc442a53877aac72d8b5.png",
+    "static/media/Pidgetto.png": "/webappdeploy/static/media/Pidgetto.f2725aac673c05d801e9.png",
+    "static/media/Charmander.png": "/webappdeploy/static/media/Charmander.cf2166b8aaa26419cd26.png",
+    "static/media/helpnews2.png": "/webappdeploy/static/media/helpnews2.7774ff2120e73e3da73e.png",
+    "static/media/helpnews3.png": "/webappdeploy/static/media/helpnews3.89b2d8a507fedaa047dc.png",
+    "static/media/worknews2.png": "/webappdeploy/static/media/worknews2.5622836cf4840ada50fe.png",
+    "static/media/Pickachu.png": "/webappdeploy/static/media/Pickachu.c60b0029700b8210134d.png",
+    "static/media/Squirtle.png": "/webappdeploy/static/media/Squirtle.9bd57ed2b8f284b1c03f.png",
+    "static/media/pokeball.png": "/webappdeploy/static/media/pokeball.2a295b5de1a82836ee28.png",
+    "static/media/carousel1.png": "/webappdeploy/static/media/carousel1.004a67f6394153c30ef6.png",
+    "static/media/carousel3.png": "/webappdeploy/static/media/carousel3.52629621db65d427d493.png",
+    "static/media/logo.png": "/webappdeploy/static/media/logo.30c0ced009fa8fc87849.png",
+    "static/media/ourambassadors.png": "/webappdeploy/static/media/ourambassadors.2c0d03ed9c996d49560f.png",
+    "static/media/carousel2.png": "/webappdeploy/static/media/carousel2.334f57e4e8c3fa1b451c.png",
+    "static/media/carousel4.png": "/webappdeploy/static/media/carousel4.954a2605f65347126b1d.png",
+    "static/media/help2.jpg": "/webappdeploy/static/media/help2.65170784bf6404959613.jpg",
+    "static/media/WAAW-banner-1.jpg": "/webappdeploy/static/media/WAAW-banner-1.b4136b8fc75eb68d240a.jpg",
+    "static/media/help3.jpg": "/webappdeploy/static/media/help3.ddd4845a68490001f3fb.jpg",
+    "static/media/tom_listening.jpg": "/webappdeploy/static/media/tom_listening.e473d75715dc7cc27246.jpg",
+    "static/media/people-standing-together.svg": "/webappdeploy/static/media/people-standing-together.73fcfbe4c84f737cb09e615f3c2d30ef.svg",
+    "static/media/worknews1.png": "/webappdeploy/static/media/worknews1.f6978331a4afe9d9471b.png",
+    "index.html": "/webappdeploy/index.html",
+    "main.e33d87a3.css.map": "/webappdeploy/static/css/main.e33d87a3.css.map",
+    "main.055b2533.js.map": "/webappdeploy/static/js/main.055b2533.js.map",
+    "483.b01fc26e.chunk.js.map": "/webappdeploy/static/js/483.b01fc26e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e33d87a3.css",
+    "static/js/main.055b2533.js"
+  ]
+}
